@@ -1,0 +1,12 @@
+C:\Users\1\Downloads\Cursovaya\Cursovaya\bin\Debug\Cursovaya.mdf
+C:\Users\1\Downloads\Cursovaya\Cursovaya\bin\Debug\Cursovaya_log.ldf
+C:\Users\1\Downloads\Cursovaya\Cursovaya\bin\Debug\Cursovaya.exe.config
+C:\Users\1\Downloads\Cursovaya\Cursovaya\bin\Debug\Cursovaya.exe
+C:\Users\1\Downloads\Cursovaya\Cursovaya\bin\Debug\Cursovaya.pdb
+C:\Users\1\Downloads\Cursovaya\Cursovaya\obj\Debug\Cursovaya.csproj.AssemblyReference.cache
+C:\Users\1\Downloads\Cursovaya\Cursovaya\obj\Debug\Cursovaya.Main.resources
+C:\Users\1\Downloads\Cursovaya\Cursovaya\obj\Debug\Cursovaya.Properties.Resources.resources
+C:\Users\1\Downloads\Cursovaya\Cursovaya\obj\Debug\Cursovaya.csproj.GenerateResource.cache
+C:\Users\1\Downloads\Cursovaya\Cursovaya\obj\Debug\Cursovaya.csproj.CoreCompileInputs.cache
+C:\Users\1\Downloads\Cursovaya\Cursovaya\obj\Debug\Cursovaya.exe
+C:\Users\1\Downloads\Cursovaya\Cursovaya\obj\Debug\Cursovaya.pdb
